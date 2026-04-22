@@ -1,0 +1,15 @@
+{
+    "@@locale": "en",
+    "homeAppBarTitle": "GenUI Home",
+    "@homeAppBarTitle": {
+        "description": "Text shown in the AppBar of the GenUI home page"
+    },
+    "homeComposingHint": "Composing your home screen...",
+    "@homeComposingHint": {
+        "description": "Hint text shown while Gemini is composing the home surface"
+    },
+    "homeErrorTitle": "Something went wrong",
+    "@homeErrorTitle": {
+        "description": "Title shown when the home surface failed to render"
+    }
+}
